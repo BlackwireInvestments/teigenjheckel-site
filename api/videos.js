@@ -21,7 +21,14 @@ function merge(lists) {
 }
 
 module.exports = async (req, res) => {
+  const key = process.env.YOUTUBE_API_KEY; // optional: YouTube's official connection, used instead of the public feed
   const got = await Promise.allSettled(LISTS.map(async id => {
+    if (key) {
+      const r = await fetch('https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&maxResults=15&playlistId=' + id, { headers: { 'X-Goog-Api-Key': key }, signal: AbortSignal.timeout(6000) });
+      if (!r.ok) throw new Error('YouTube API ' + r.status);
+      return ((await r.json()).items || []).map(i => ({ id: i.contentDetails.videoId, title: i.snippet.title.trim(), date: i.contentDetails.videoPublishedAt || '' }))
+        .filter(v => /[a-z0-9]/i.test(v.title) && v.date >= SINCE);
+    }
     const r = await fetch('https://www.youtube.com/feeds/videos.xml?playlist_id=' + id, { signal: AbortSignal.timeout(6000) });
     if (!r.ok) throw new Error('YouTube ' + r.status);
     return parse(await r.text());
