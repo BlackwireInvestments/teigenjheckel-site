@@ -1,10 +1,10 @@
 {
   "redirects": [
-    { "source": "/kommandr-os.html", "destination": "https://www.kommandros.com/", "permanent": false },
-    { "source": "/flipping-essentials.html", "destination": "https://www.kommandros.com/", "permanent": false },
-    { "source": "/established-flippers.html", "destination": "https://www.kommandros.com/", "permanent": false },
-    { "source": "/pro-ai-max.html", "destination": "https://www.kommandros.com/", "permanent": false },
-    { "source": "/veyrko.html", "destination": "https://www.kommandros.com/discover-veyrko", "permanent": false },
-    { "source": "/herkulys.html", "destination": "https://www.kommandros.com/herkulys", "permanent": false }
+    { "source": "/kommandr-os.html", "destination": "https://www.kommandros.com/?utm_source=teigenjheckel.org&utm_medium=website&utm_campaign=old_page", "permanent": false },
+    { "source": "/flipping-essentials.html", "destination": "https://www.kommandros.com/?utm_source=teigenjheckel.org&utm_medium=website&utm_campaign=old_page", "permanent": false },
+    { "source": "/established-flippers.html", "destination": "https://www.kommandros.com/?utm_source=teigenjheckel.org&utm_medium=website&utm_campaign=old_page", "permanent": false },
+    { "source": "/pro-ai-max.html", "destination": "https://www.kommandros.com/?utm_source=teigenjheckel.org&utm_medium=website&utm_campaign=old_page", "permanent": false },
+    { "source": "/veyrko.html", "destination": "https://www.kommandros.com/discover-veyrko?utm_source=teigenjheckel.org&utm_medium=website&utm_campaign=old_page", "permanent": false },
+    { "source": "/herkulys.html", "destination": "https://www.kommandros.com/herkulys?utm_source=teigenjheckel.org&utm_medium=website&utm_campaign=old_page", "permanent": false }
   ]
 }
