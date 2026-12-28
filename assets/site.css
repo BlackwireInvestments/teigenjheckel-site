@@ -215,3 +215,10 @@ dialog h2{font-size:25px}dialog p{color:var(--mut);margin-top:12px}dialog .n2{fo
 .flow.wide{max-width:1000px}
 .cal{display:block;width:100%;height:760px;border:0;border-radius:12px;background:#fff}
 @media(max-width:720px){.cal{height:860px}}
+
+.btns.mid{justify-content:center}
+.big-lead{font-size:clamp(19px,2vw,23px)!important;color:var(--bone)!important}
+.kshot{display:block;max-width:920px;margin:64px auto 0}
+.talk{padding:124px 0;text-align:center;background:radial-gradient(800px 460px at 50% 100%,rgba(201,169,97,.2),transparent 70%),var(--bg)}
+.talk h2{font-size:clamp(44px,7vw,84px)}.talk .big-lead{margin-top:16px}
+@media(max-width:720px){.talk{padding:84px 0}.kshot{margin-top:44px}.vision .btn.big,.talk .btn.big{padding:0 18px;font-size:17px}}
