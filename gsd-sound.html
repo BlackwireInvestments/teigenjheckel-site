@@ -13,6 +13,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GSD Sound — The Sound of the Movement</title>
+<meta name="description" content="GSD Sound is an independent record label and the home of Teigen James. Stream every release on Spotify, Apple Music or YouTube.">
+<link rel="canonical" href="https://www.teigenjheckel.org/gsd-sound.html">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="GSD Sound — The Sound of the Movement">
+<meta property="og:description" content="GSD Sound is an independent record label and the home of Teigen James. Stream every release on Spotify, Apple Music or YouTube.">
+<meta property="og:image" content="https://www.teigenjheckel.org/assets/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -133,7 +139,7 @@ footer{border-top:1px solid var(--line);padding:46px 0;text-align:center;color:v
 <header class="nav"><div class="wrap">
   <a class="brand" href="index.html">GSD<span class="g"> SOUND</span></a>
   <nav class="navlinks"><a href="kommandr-os.html">Kommandr OS</a><a class="on" href="gsd-sound.html">GSD Sound</a><a href="teigen-james-merch.html">Merch</a><a href="kryptx-store.html">KRYPTX</a><a href="blackwire-investments.html">BlackWire</a><a href="kryptx-koffee.html">Kryptx Koffee</a></nav>
-  <a class="btn btn-gold" href="#demo">Submit a demo</a>
+  <a class="btn btn-gold" href="https://open.spotify.com/artist/5mBjNQoDKpEs2rJxeFzDuj" target="_blank" rel="noopener">Listen on Spotify</a>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -167,14 +173,6 @@ footer{border-top:1px solid var(--line);padding:46px 0;text-align:center;color:v
   </div>
 </div></section>
 
-<section class="sec" id="demo"><div class="wrap"><div class="demo">
-  <span class="eyebrow">A&amp;R · Open Submissions</span>
-  <h2 style="margin-top:14px">Think you've got it?</h2>
-  <p>Drop your best link. If it's real, we'll find you. GSD Sound is always listening.</p>
-  <div class="frm"><input type="text" id="demo-link" placeholder="Paste your track / SoundCloud / IG link"><button class="btn btn-gold" onclick="submitDemo()">Submit</button></div>
-  <div class="ok" id="demo-ok">Got it — we're listening. ✓</div>
-</div></div></section>
-
 <footer><div class="wrap">© 2026 GSD SOUND · A TEIGEN J. HECKEL COMPANY · GET IT DONE</div></footer>
 
 <script>
@@ -193,7 +191,6 @@ const TRACKS=[
 ];
 const $=id=>document.getElementById(id);
 function renderReleases(){$('rel').innerHTML=TRACKS.map(x=>{var q=encodeURIComponent('Teigen James '+x.t);return `<div class="relcard"><div class="cov" style="background-image:linear-gradient(180deg,transparent 58%,rgba(8,8,10,.55)),url('https://i.ytimg.com/vi/${x.id}/hqdefault.jpg')">${x.tag?`<span class="rtag">${x.tag}</span>`:''}</div><div class="ti">${x.t}</div><div class="plays"><a class="sp" href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/search?term=${q}" target="_blank" rel="noopener">Apple</a><a href="https://www.youtube.com/watch?v=${x.id}" target="_blank" rel="noopener">YouTube</a></div></div>`;}).join('');}
-function submitDemo(){const v=$('demo-link').value.trim();if(!v)return;$('demo-link').value='';$('demo-ok').style.display='block';}
 renderReleases();
 </script>
 </body>

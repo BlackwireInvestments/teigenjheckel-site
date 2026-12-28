@@ -13,6 +13,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kryptx Koffee — Brewed in the Dark</title>
+<meta name="description" content="KRYPTX Koffee: small-batch coffee and gear, part of the Teigen J. Heckel brands.">
+<link rel="canonical" href="https://www.teigenjheckel.org/kryptx-koffee.html">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Kryptx Koffee — Brewed in the Dark">
+<meta property="og:description" content="KRYPTX Koffee: small-batch coffee and gear, part of the Teigen J. Heckel brands.">
+<meta property="og:image" content="https://www.teigenjheckel.org/assets/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -216,23 +222,6 @@ footer{border-top:1px solid var(--line);padding:44px 0;text-align:center;color:v
   <div class="subvis" id="subvis"></div>
 </div></div></section>
 
-<section class="sec"><div class="wrap">
-  <div class="shead"><span class="eyebrow">Operators on it</span><h2>Fuel they swear by.</h2></div>
-  <div class="reviews">
-    <div class="rev"><div class="st">★★★★★</div><p>"ONYX is the boldest cup I've had at home. Smooth, zero bitterness. I'm on the subscription now."</p><div class="by">— J. MERCER · VERIFIED</div></div>
-    <div class="rev"><div class="st">★★★★★</div><p>"GHOST in the morning, CIPHER for the afternoon shot. The bags look unreal on the counter too."</p><div class="by">— A. ROSE · VERIFIED</div></div>
-    <div class="rev"><div class="st">★★★★★</div><p>"Cold Protocol is dangerously smooth. Showed up fresh, sealed, perfect. This is my coffee now."</p><div class="by">— T. NWOSU · VERIFIED</div></div>
-  </div>
-</div></section>
-
-<section class="sec alt"><div class="wrap"><div class="newsletter">
-  <span class="eyebrow" style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.34em;color:var(--crema)">The Inner Circle</span>
-  <h2 style="margin-top:12px">Get new roasts first.</h2>
-  <p>Drop your email for early access to limited roasts, restocks, and operator-only deals.</p>
-  <form class="frm" onsubmit="return nlDone(event)"><input required type="email" placeholder="Your email"><button class="btn btn-gold" type="submit">Subscribe</button></form>
-  <div class="nlok" id="nlok">You're in. Welcome to the inner circle. ✓</div>
-</div></div></section>
-
 <div class="overlay" id="overlay"><div class="modal" style="position:relative">
   <button class="x" onclick="closeModal()">✕</button>
   <div class="mimg" id="mimg"></div>
@@ -311,8 +300,7 @@ function chq(x,d){cart[x].qty+=d;if(cart[x].qty<1)cart.splice(x,1);updateCart();
 function rm(x){cart.splice(x,1);updateCart();}
 function openCart(){$('drawer').classList.add('open');$('scrim').classList.add('open');}
 function closeCart(){$('drawer').classList.remove('open');$('scrim').classList.remove('open');}
-function checkout(){if(!cart.length){toast('Your cart is empty');return;}if(CART_CHECKOUT_URL){location.href=CART_CHECKOUT_URL;return;}toast('Connect Stripe to enable checkout');}
-function nlDone(e){e.preventDefault();e.target.querySelectorAll('input,button').forEach(x=>x.style.display='none');$('nlok').style.display='block';return false;}
+function checkout(){if(!cart.length){toast('Your cart is empty');return;}if(CART_CHECKOUT_URL){location.href=CART_CHECKOUT_URL;return;}toast('Checkout is not open yet');}
 let tt;function toast(m){$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),2200);}
 render();updateCart();
 </script>

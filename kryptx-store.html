@@ -13,6 +13,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KRYPTX — Encrypted Luxury</title>
+<meta name="description" content="KRYPTX sport and streetwear, part of the Teigen J. Heckel brands.">
+<link rel="canonical" href="https://www.teigenjheckel.org/kryptx-store.html">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="KRYPTX — Encrypted Luxury">
+<meta property="og:description" content="KRYPTX sport and streetwear, part of the Teigen J. Heckel brands.">
+<meta property="og:image" content="https://www.teigenjheckel.org/assets/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -194,15 +200,6 @@ footer{border-top:1px solid var(--line);padding:44px 0;text-align:center;color:v
   </div>
 </div></section>
 
-<section class="sec"><div class="wrap">
-  <div class="shead"><span class="eyebrow">Worn by the relentless</span><h2>The uniform of the ambitious.</h2></div>
-  <div class="reviews">
-    <div class="rev"><div class="st">★★★★★</div><p>"Walked in a meeting wearing the hoodie and instantly felt like the most put-together person in the room. The weight is insane."</p><div class="by">— MARCUS R. · VERIFIED</div></div>
-    <div class="rev"><div class="st">★★★★★</div><p>"Best quality I've owned, full stop. The embroidery detail is so clean. Already came back for the golf line."</p><div class="by">— SOPHIA L. · VERIFIED</div></div>
-    <div class="rev"><div class="st">★★★★★</div><p>"People ask me where it's from every time. It just looks expensive — because it is, and it's worth it."</p><div class="by">— D. CARTER · VERIFIED</div></div>
-  </div>
-</div></section>
-
 <section class="sec alt"><div class="wrap"><div class="shead">
   <span class="eyebrow">Drop 001</span><h2>Wear the standard. Become it.</h2>
   <p>Numbered, embroidered, and built to outlast every trend. Once this drop is gone, it's archived for good.</p>
@@ -327,7 +324,7 @@ function chq(x,d){cart[x].qty+=d;if(cart[x].qty<1)cart.splice(x,1);updateCart();
 function rm(x){cart.splice(x,1);updateCart();}
 function openCart(){$('drawer').classList.add('open');$('scrim').classList.add('open');}
 function closeCart(){$('drawer').classList.remove('open');$('scrim').classList.remove('open');}
-function checkout(){if(!cart.length){toast('Your cart is empty');return;}if(CART_CHECKOUT_URL){location.href=CART_CHECKOUT_URL;return;}toast('Connect Stripe to enable checkout');}
+function checkout(){if(!cart.length){toast('Your cart is empty');return;}if(CART_CHECKOUT_URL){location.href=CART_CHECKOUT_URL;return;}toast('Checkout is not open yet');}
 let tt;function toast(m){$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),2200);}
 render();updateCart();
 </script>
