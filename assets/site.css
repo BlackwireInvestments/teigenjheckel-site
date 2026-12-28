@@ -51,6 +51,7 @@ a:hover>.thumb img{transform:scale(1.02)}
 .aside{margin-top:28px;color:var(--mut);font-size:16px}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .hero .say{font-size:clamp(24px,2.6vw,32px);font-weight:600;letter-spacing:-.02em;line-height:1.25;margin-top:22px}
+.hero .proof{color:#E8D6A6;font-weight:600;font-size:19px;line-height:1.4;margin-top:12px}.hero .proof+.lead{margin-top:12px;font-size:18px;max-width:29em}
 .hero .say+.lead{margin-top:12px;font-size:18px;max-width:29em}
 .tbd{display:inline-block;border:1px dashed var(--gold);border-radius:4px;color:var(--gold);padding:1px 8px;font-size:14px;font-weight:600}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
