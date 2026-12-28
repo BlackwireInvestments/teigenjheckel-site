@@ -23,13 +23,14 @@ h2{font-size:clamp(32px,4.2vw,50px)}
 .nav nav a{padding:10px 0}.nav nav a:hover{color:var(--bone)}
 
 .hero{position:relative;overflow:hidden}
-.hero .wrap{position:relative;z-index:1;min-height:min(720px,calc(100vh - 68px));display:flex;align-items:center}
-.hero-copy{width:52%;padding:72px 0}
+.hero .wrap{position:relative;z-index:1;min-height:min(56.7vw,680px);display:flex;align-items:center}
+.hero-copy{width:50%;padding:56px 0}
 .hero h1{font-size:clamp(42px,5.6vw,70px);letter-spacing:-.035em}
 .hero h1 em{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:0;line-height:1.15;padding-bottom:.08em;background:var(--sheen);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .hero .lead{font-size:19px;margin-top:24px;max-width:27em}
-.hero-photo{position:absolute;top:0;right:0;bottom:0;width:48%;-webkit-mask:linear-gradient(90deg,transparent,#000 30%);mask:linear-gradient(90deg,transparent,#000 30%)}
+.hero-photo{position:absolute;top:0;left:50%;bottom:0;width:min(50%,600px);-webkit-mask:linear-gradient(90deg,transparent,#000 30%);mask:linear-gradient(90deg,transparent,#000 30%)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 12%}
+@media(min-width:1201px){.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 80%,#08080A)}}
 
 
 .sec{padding:112px 0}
@@ -154,7 +155,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px}footer a:hover{color:var(--b
   .cols{grid-template-columns:1fr}
   .who{margin-top:52px}
     form .btn{flex:1 1 100%}
-  .hero-photo{position:relative;width:100%;height:min(88vw,46vh);-webkit-mask:linear-gradient(180deg,#000 62%,transparent);mask:linear-gradient(180deg,#000 62%,transparent)}
+  .hero-photo{position:relative;left:0;width:100%;height:min(88vw,46vh);-webkit-mask:linear-gradient(180deg,#000 62%,transparent);mask:linear-gradient(180deg,#000 62%,transparent)}
   .hero-photo img{object-position:60% 8%}
   .hero .wrap{display:block;min-height:0}
   .hero-copy{width:auto;padding:4px 0 44px}
