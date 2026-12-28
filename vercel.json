@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/kommandr-os.html", "destination": "https://www.kommandros.com/", "permanent": false }
+  ]
+}

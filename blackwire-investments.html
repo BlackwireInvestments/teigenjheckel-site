@@ -13,6 +13,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BlackWire Investments — The Companies We Build</title>
+<meta name="description" content="BlackWire Investments is the holding company behind the Teigen J. Heckel brands.">
+<link rel="canonical" href="https://www.teigenjheckel.org/blackwire-investments.html">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="BlackWire Investments — The Companies We Build">
+<meta property="og:description" content="BlackWire Investments is the holding company behind the Teigen J. Heckel brands.">
+<meta property="og:image" content="https://www.teigenjheckel.org/assets/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -147,14 +153,10 @@ footer{border-top:1px solid var(--line);padding:48px 0;text-align:center;color:v
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <div class="shead"><span class="eyebrow">Partners</span><h2>Who we build with.</h2><p>Operators and brands across America that partner with BlackWire to move assets and grow revenue. Drop your logo in — we're always adding.</p></div>
+  <div class="shead"><span class="eyebrow">Partners</span><h2>Who we build with.</h2><p>Operators and brands across America that partner with BlackWire to move assets and grow revenue.</p></div>
   <div class="partners">
     <div class="partner"><div class="pn">Complete Care Masonry</div><div class="ps">CONSTRUCTION · PARTNER</div></div>
     <div class="partner"><div class="pn">Heckel Group</div><div class="ps">OPERATIONS · PARTNER</div></div>
-    <div class="partner ph"><div class="pn">National Auto Dealers</div><div class="ps">AUTOMOTIVE · ADD LOGO</div></div>
-    <div class="partner ph"><div class="pn">Furniture Retailers</div><div class="ps">HOME · ADD LOGO</div></div>
-    <div class="partner ph"><div class="pn">Liquidation Networks</div><div class="ps">ASSETS · ADD LOGO</div></div>
-    <div class="partner ph"><div class="pn">Your Brand Here</div><div class="ps">PARTNER WITH US →</div></div>
   </div>
 </div></section>
 
@@ -182,17 +184,11 @@ footer{border-top:1px solid var(--line);padding:48px 0;text-align:center;color:v
   <div>
     <span class="eyebrow">Work / Partner With Us</span>
     <h2 style="margin-top:14px">Let's build <span class="i">together.</span></h2>
-    <p>Operator, brand, supplier, or talent — if you've got assets to move or a business to scale, BlackWire wants to talk. Apply below.</p>
+    <p>If you've got a business to scale, BlackWire wants to talk.</p>
   </div>
   <div>
-    <form class="form" id="bwform" onsubmit="return submitApp(event)">
-      <div class="two"><input required type="text" placeholder="Full name"><input type="text" placeholder="Company"></div>
-      <div class="two"><input required type="email" placeholder="Email"><input type="tel" placeholder="Phone"></div>
-      <select><option value="">I'm interested in… (select)</option><option>Partnering my business</option><option>Selling / moving assets</option><option>Working with BlackWire</option><option>Investment / capital</option><option>Other</option></select>
-      <textarea placeholder="Tell us what you bring and what you're looking to build…"></textarea>
-      <button class="btn btn-gold" type="submit">Submit application</button>
-      <div class="okmsg" id="okmsg">Application received. The BlackWire team will be in touch. ✓</div>
-    </form>
+    <a class="btn btn-gold" href="https://www.kommandros.com/partner-with-us">Apply on kommandros.com</a>
+    <p style="margin-top:16px;font-size:15px">For furniture flippers and stores.</p>
   </div>
 </div></div></section>
 
@@ -203,8 +199,6 @@ function run(el){const to=+el.dataset.to,suf=el.dataset.suffix||'';let n=0;const
   const t=setInterval(()=>{n+=step;if(n>=to){n=to;clearInterval(t);}el.textContent=n+suf;},34);}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io.unobserve(e.target);}}),{threshold:.6});
 document.querySelectorAll('.stat .n').forEach(el=>io.observe(el));
-/* Apply form: wire this to your GoHighLevel form/CRM webhook for real submissions. */
-function submitApp(e){e.preventDefault();document.getElementById('bwform').querySelectorAll('input,select,textarea,button').forEach(x=>{if(x.type!=='button')x.style.display='none'});document.getElementById('okmsg').style.display='block';return false;}
 </script>
 </body>
 </html>
