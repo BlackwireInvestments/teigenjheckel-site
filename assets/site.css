@@ -223,3 +223,5 @@ dialog h2{font-size:25px}dialog p{color:var(--mut);margin-top:12px}dialog .n2{fo
 .talk{padding:124px 0;text-align:center;background:radial-gradient(800px 460px at 50% 100%,rgba(201,169,97,.2),transparent 70%),var(--bg)}
 .talk h2{font-size:clamp(44px,7vw,84px)}.talk .big-lead{margin-top:16px}
 @media(max-width:720px){.talk{padding:84px 0}.kshot{margin-top:44px}.vision .btn.big,.talk .btn.big{padding:0 18px;font-size:17px}}
+.kos-logo.mid{justify-content:center;font-size:30px;margin-bottom:18px}.kos-logo.mid img{width:60px;height:60px}
+@media(max-width:720px){.kos-logo.mid{font-size:24px}.kos-logo.mid img{width:48px;height:48px}}
